@@ -1,9 +1,5 @@
 # CodeAlpha Data Science Internship Projects
 
-<p align="center">
-  <img src="image.png" alt="CodeAlpha internship projects" width="700">
-</p>
-
 This repository contains three data science and machine learning projects completed during the **CodeAlpha Data Science Internship**.
 
 ## Projects
